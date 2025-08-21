@@ -1,0 +1,544 @@
+{
+    "cells": [
+      {
+        "position": {
+          "x": 250,
+          "y": 0
+        },
+        "size": {
+          "width": 190,
+          "height": 40
+        },
+        "attrs": {
+          "text": {
+            "text": "收集",
+            "label": {
+              "fontSize": "15",
+              "text": "收集",
+              "fill": "#FFFFFF"
+            },
+            "body": {
+              "strokeWidth": "0",
+              "fill": "#6C99FE"
+            }
+          }
+        },
+        "visible": true,
+        "shape": "custom-rect",
+        "ports": {
+          "groups": {
+            "top": {
+              "position": "top",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "right": {
+              "position": "right",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "bottom": {
+              "position": "bottom",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "left": {
+              "position": "left",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          },
+          "items": [
+            {
+              "group": "top",
+              "id": "3eb9763f-fb04-4f4e-a411-86bb229d5dcc",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "right",
+              "id": "04c130c1-d32c-4285-b1c0-ed6675c18a85",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "bottom",
+              "id": "d6a860a8-e474-4eaa-90b8-9a8059574e75",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "left",
+              "id": "4a0a235f-d200-4dd3-a6b8-57d55d60668b",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "id": "d23d7b2c-4009-4086-bfff-49b919ee6807",
+        "knob": null,
+        "source": {},
+        "target": {},
+        "labels": [],
+        "zIndex": -1
+      },
+      {
+        "position": {
+          "x": 500,
+          "y": 0
+        },
+        "size": {
+          "width": 190,
+          "height": 40
+        },
+        "attrs": {
+          "text": {
+            "text": "使用",
+            "label": {
+              "fontSize": "15",
+              "text": "使用",
+              "fill": "#FFFFFF"
+            },
+            "body": {
+              "strokeWidth": "0",
+              "fill": "#6C99FE"
+            }
+          }
+        },
+        "visible": true,
+        "shape": "custom-rect",
+        "ports": {
+          "groups": {
+            "top": {
+              "position": "top",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "right": {
+              "position": "right",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "bottom": {
+              "position": "bottom",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "left": {
+              "position": "left",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          },
+          "items": [
+            {
+              "group": "top",
+              "id": "c7a8c748-5a35-47b4-914c-4b359db1ec11",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "right",
+              "id": "0321293e-9f0d-471b-a495-8bed58774eff",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "bottom",
+              "id": "4471e68b-bf6e-4c35-a80e-9485752c961e",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "left",
+              "id": "8a9010ed-73a9-49a1-9c1f-a0e8a7b5ceeb",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "id": "033965ea-55cb-48c5-8ef4-6224352b592c",
+        "knob": null,
+        "source": {},
+        "target": {},
+        "labels": [],
+        "zIndex": -1
+      },
+      {
+        "position": {
+          "x": 750,
+          "y": 0
+        },
+        "size": {
+          "width": 190,
+          "height": 40
+        },
+        "attrs": {
+          "text": {
+            "text": "存储",
+            "label": {
+              "fontSize": "15",
+              "text": "存储",
+              "fill": "#FFFFFF"
+            },
+            "body": {
+              "strokeWidth": "0",
+              "fill": "#6C99FE"
+            }
+          }
+        },
+        "visible": true,
+        "shape": "custom-rect",
+        "ports": {
+          "groups": {
+            "top": {
+              "position": "top",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "right": {
+              "position": "right",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "bottom": {
+              "position": "bottom",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "left": {
+              "position": "left",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          },
+          "items": [
+            {
+              "group": "top",
+              "id": "167055a0-6ca9-4e43-bfb1-00445ac88fb2",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "right",
+              "id": "2720b6cc-e515-445a-a8e1-edc765c96b36",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "bottom",
+              "id": "9c480270-0756-4487-a05d-1d25e6cd7cd1",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            {
+              "group": "left",
+              "id": "3fe64513-c27e-4924-8ffd-a5db613707ec",
+              "attrs": {
+                "circle": {
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "id": "fe766934-bb1e-4399-9d15-0377f4c2e1f0",
+        "knob": null,
+        "source": {},
+        "target": {},
+        "labels": [],
+        "zIndex": 2
+      },
+      {
+        "position": {
+          "x": 1000,
+          "y": 0
+        },
+        "size": {
+          "width": 190,
+          "height": 40
+        },
+        "attrs": {
+          "text": {
+            "text": "保留",
+            "label": {
+              "fontSize": "15",
+              "text": "保留",
+              "fill": "#FFFFFF"
+            },
+            "body": {
+              "strokeWidth": "0",
+              "fill": "#6C99FE"
+            }
+          }
+        },
+        "visible": true,
+        "shape": "custom-rect",
+        "ports": {
+          "groups": {
+            "top": {
+              "position": "top",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "right": {
+              "position": "right",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "bottom": {
+              "position": "bottom",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            },
+            "left": {
+              "position": "left",
+              "attrs": {
+                "circle": {
+                  "r": 0,
+                  "magnet": false,
+                  "stroke": "#5F95FF",
+                  "strokeWidth": 1,
+                  "fill": "#fff",
+                  "style": {
+                    "visibility": "hidden"
+                  }
+                }
+              }
+            }
+          },
+          "items": [
+            {
+              "group": "top",
+              "id": "50672a35-b61c-42d7-968c-fb4f704c4f14"
+            },
+            {
+              "group": "right",
+              "id": "86b83b94-c5f2-4d22-b741-ef1794d36efa"
+            },
+            {
+              "group": "bottom",
+              "id": "d8fd45f5-7b20-413f-8925-cbcfbc5cd6c8"
+            },
+            {
+              "group": "left",
+              "id": "cbe06437-7355-40ac-bd72-78edad097c4e"
+            }
+          ]
+        },
+        "id": "90fca563-5382-481c-a5bc-5056045b759f",
+        "knob": null,
+        "source": {},
+        "target": {},
+        "labels": [],
+        "zIndex": 2
+      }
+    ]
+}

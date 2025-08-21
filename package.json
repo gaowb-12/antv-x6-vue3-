@@ -1,0 +1,21 @@
+{
+  "name": "relation-graph",
+  "version": "0.0.1",
+  "description": "关系图谱",
+  "author": "",
+  "license": "ISC",
+  "main": "./index.js",
+  "dependencies": {
+    "@antv/x6": "npm:@antv/x6@^2.18.1",
+    "@antv/x6-plugin-scroller": "^2.0.10",
+    "@antv/x6-v1": "npm:@antv/x6@^1.34.13",
+    "@antv/x6-vue-shape": "^2.1.2",
+    "@element-plus/icons-vue": "2.3.1",
+    "dagre": "^0.7.4",
+    "element-plus": "2.4.3",
+    "insert-css": "^2.0.0",
+    "vue": "3.3.9",
+    "vue-router": "4.2.5"
+  },
+  "devDependencies": {}
+}
